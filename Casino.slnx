@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Casino.Betting/Casino.Betting.csproj" />
+    <Project Path="src/Casino.ConsoleApp/Casino.ConsoleApp.csproj" />
+    <Project Path="src/Casino.Game/Casino.Game.csproj" />
+    <Project Path="src/Casino.Messaging/Casino.Messaging.csproj" />
+    <Project Path="src/Casino.Wallet/Casino.Wallet.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Casino.Betting.Tests/Casino.Betting.Tests.csproj" />
+    <Project Path="tests/Casino.ConsoleApp.Tests/Casino.ConsoleApp.Tests.csproj" />
+    <Project Path="tests/Casino.Game.Tests/Casino.Game.Tests.csproj" />
+    <Project Path="tests/Casino.Messaging.Tests/Casino.Messaging.Tests.csproj" />
+    <Project Path="tests/Casino.Wallet.Tests/Casino.Wallet.Tests.csproj" />
+  </Folder>
+</Solution>
